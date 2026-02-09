@@ -1,0 +1,9 @@
+{
+  "name": "Wishi",
+  "description": "La aplicación definitiva para organizar intercambios de regalos, cumpleaños y el amigo invisible con funciones premium, IA y seguimiento de gastos.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
